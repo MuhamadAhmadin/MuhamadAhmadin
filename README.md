@@ -20,7 +20,7 @@
 
 Saya Muhamad Ahmadin, seorang Konsultan ICT dan Fullstack Web Developer yang berbasis di Cirebon, Indonesia. Dengan pengalaman lebih dari 7 tahun, saya berfokus pada pengembangan sistem web kompleks, solusi enterprise resource planning (ERP), dan aplikasi mobile native.
 
-Keahlian saya berakar kuat di sektor publik dan penegakan hukum, di mana saya memimpin pengembangan serta pengelolaan sistem-sistem kritikal untuk instansi pemerintah dan Kepolisian Negara Republik Indonesia (Polri). Fokus saya adalah membangun infrastruktur digital yang aman, skalabel, dan efisien untuk menyederhanakan layanan publik serta alur kerja operasional.
+Saya memiliki pengalaman kuat di sektor publik dan penegakan hukum dalam menangani pengembangan serta pengelolaan sistem-sistem kritikal untuk instansi pemerintah dan Kepolisian Negara Republik Indonesia (Polri). Fokus saya adalah membangun infrastruktur digital yang aman, skalabel, dan efisien guna menyederhanakan layanan publik serta alur kerja operasional.
 
 Pendekatan saya menggabungkan ketelitian teknis dengan cara berpikir strategis. Saya tidak sekadar menulis kode; saya menyelesaikan tantangan kelembagaan yang kompleks melalui transformasi digital dan arsitektur sistem yang kokoh.
 
@@ -30,7 +30,7 @@ Pendekatan saya menggabungkan ketelitian teknis dengan cara berpikir strategis. 
 
 - Pengembangan sistem web kompleks dan solusi enterprise resource planning (ERP)
 - Aplikasi mobile native untuk kebutuhan operasional lapangan
-- Transformasi digital sektor publik dan penegakan hukum
+- Transformasi digital sektor publik
 - Perancangan arsitektur sistem yang aman, skalabel, dan efisien
 - Integrasi layanan pemerintahan: tanda tangan elektronik (TTE) BSrE BSSN, QRIS, dan Virtual Account
 
